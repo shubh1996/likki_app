@@ -47,7 +47,7 @@ export interface ProductData {
     category: string;
   }>;
   quantityOptions: Array<{
-    stems: number;
+    stems: number; // "stems" is the DB column name for quantity units
     priceModifier: number;
   }>;
 }

@@ -227,7 +227,7 @@ export default function OrderHistory() {
                         </p>
                         <p className="text-sm text-gray-600">
                           Qty: {item.quantity}
-                          {item.selectedQuantityStems && ` · ${item.selectedQuantityStems} stems`}
+                          {item.selectedQuantityStems && ` · ${item.selectedQuantityStems} units`}
                           {item.selectedCombo && ` · ${item.selectedCombo}`}
                         </p>
                       </div>

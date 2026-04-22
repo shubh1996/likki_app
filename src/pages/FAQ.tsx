@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ArrowLeft, HelpCircle, ChevronDown, ChevronUp, Sprout, Truck, CreditCard, RotateCcw, Gift, Leaf, Sparkles } from 'lucide-react';
+import { ArrowLeft, HelpCircle, ChevronDown, ChevronUp, Truck, CreditCard, RotateCcw, Gift, Package } from 'lucide-react';
 
 interface FAQItem {
   question: string;
@@ -29,50 +29,24 @@ export default function FAQ() {
 
   const faqCategories: FAQCategory[] = [
     {
-      title: 'About Our Flowers',
-      icon: <Sparkles className="w-5 h-5 text-terracotta-500" />,
+      title: 'About Our Products',
+      icon: <Package className="w-5 h-5 text-terracotta-500" />,
       faqs: [
         {
-          question: 'What are Likki App flowers made of?',
-          answer: 'Our flowers are handcrafted from premium, eco-friendly paper and sustainable materials. Each petal is carefully shaped by skilled artisans to create stunning, everlasting botanicals that look remarkably lifelike.'
+          question: 'What kinds of products do you sell?',
+          answer: 'We offer a curated selection of quality products across various categories. Each item is carefully selected to meet our quality standards.'
         },
         {
-          question: 'How long do the flowers last?',
-          answer: 'Unlike fresh flowers that wilt in days, Likki App creations are truly everlasting! With proper care (keeping them away from moisture and direct sunlight), your flowers will maintain their beauty for years to come.'
+          question: 'Are the product photos accurate?',
+          answer: 'We strive to photograph our products as accurately as possible. However, slight color variations may occur due to different screen settings.'
         },
         {
-          question: 'Are the colors accurate to the photos?',
-          answer: 'We strive to photograph our products as accurately as possible. However, due to the handmade nature of our products and variations in screen displays, slight color variations may occur. This uniqueness is part of what makes each piece special!'
+          question: 'Can I customize my order?',
+          answer: 'Yes! We offer customization options and add-on accessories for many products. Please contact us at contact@likki.app with your requirements.'
         },
         {
-          question: 'Can I customize my flower arrangement?',
-          answer: 'Yes! We offer customization options for special occasions. Please contact us at contact@likki.app with your requirements, and our team will work with you to create something special.'
-        }
-      ]
-    },
-    {
-      title: 'Plantable Seeds - The Magic Inside',
-      icon: <Sprout className="w-5 h-5 text-sage-600" />,
-      faqs: [
-        {
-          question: 'What are the plantable seeds in Likki App flowers?',
-          answer: 'This is what makes Likki App truly unique! Each of our paper flowers contains real, viable flower seeds embedded within. After enjoying your everlasting paper blooms, you can plant them to grow real flowers - it\'s the gift that keeps on giving!'
-        },
-        {
-          question: 'How do I plant the seeds from my flowers?',
-          answer: 'When you\'re ready to plant: (1) Gently tear or cut the paper petals into small pieces, (2) Place them in a pot with good quality soil about 1cm deep, (3) Water regularly and keep in indirect sunlight, (4) Watch your real flowers bloom in 4-8 weeks!'
-        },
-        {
-          question: 'What type of flowers will grow from the seeds?',
-          answer: 'Our flowers contain a mix of wildflower and marigold seeds - hardy varieties that grow well in Indian climate conditions. The exact bloom will be a beautiful surprise!'
-        },
-        {
-          question: 'How long are the seeds viable?',
-          answer: 'The seeds remain viable for up to 2 years when the flowers are kept in proper conditions (away from moisture and extreme temperatures). We recommend planting within a year for best germination rates.'
-        },
-        {
-          question: 'Can I plant the entire flower?',
-          answer: 'Yes! You can plant the entire paper flower. The paper is biodegradable and will break down in soil, releasing the seeds. Just bury it about 1-2cm deep in soil and water regularly.'
+          question: 'Are your products in stock?',
+          answer: 'In-stock status is shown on each product page. If an item is out of stock, you can contact us to be notified when it is available again.'
         }
       ]
     },
@@ -86,15 +60,15 @@ export default function FAQ() {
         },
         {
           question: 'Is it safe to pay online?',
-          answer: 'Absolutely! We use Razorpay, India\'s leading payment gateway, which employs bank-grade security and encryption. Your payment details are never stored on our servers.'
+          answer: 'Absolutely! We use bank-grade encryption for all transactions. Your payment details are never stored on our servers.'
         },
         {
-          question: 'Will I receive an invoice?',
-          answer: 'Yes! A receipt is emailed to you after successful payment.'
+          question: 'Will I receive a receipt?',
+          answer: 'Yes! A receipt is sent to you after successful payment.'
         },
         {
           question: 'Can I cancel my order after placing it?',
-          answer: 'Orders can be cancelled within 2 hours of placement if they haven\'t entered processing. After that, please contact our support team, and we\'ll do our best to accommodate your request.'
+          answer: 'Orders can be cancelled within 2 hours of placement if they have not entered processing. After that, please contact our support team and we will do our best to assist.'
         }
       ]
     },
@@ -104,23 +78,19 @@ export default function FAQ() {
       faqs: [
         {
           question: 'Where do you deliver?',
-          answer: 'We currently deliver across India through our trusted logistics partners. We\'re working on expanding to international shipping soon!'
+          answer: 'We currently deliver across India. We are working on expanding internationally.'
         },
         {
           question: 'How long does delivery take?',
-          answer: 'Orders are processed within 2-3 business days. Delivery typically takes 5-7 business days depending on your location. Metro cities usually receive orders faster.'
+          answer: 'Orders are processed within 2-3 business days. Delivery typically takes 5-7 business days depending on your location.'
         },
         {
           question: 'How can I track my order?',
-          answer: 'Once your order is shipped, you\'ll receive a tracking number via SMS and email. You can track your package in real-time through our logistics partner\'s website.'
+          answer: 'Once your order is shipped, you will receive a tracking number via SMS and email.'
         },
         {
           question: 'What if my package arrives damaged?',
-          answer: 'We pack our flowers with utmost care, but if your package arrives damaged, please take photos and contact us within 24 hours. We\'ll arrange a replacement or refund immediately.'
-        },
-        {
-          question: 'Do you offer express delivery?',
-          answer: 'Yes! Express delivery options are available at checkout for select locations. Express orders are prioritized and typically delivered within 2-3 business days.'
+          answer: 'Please take photos and contact us within 24 hours. We will arrange a replacement or refund promptly.'
         }
       ]
     },
@@ -130,19 +100,19 @@ export default function FAQ() {
       faqs: [
         {
           question: 'What is your return policy?',
-          answer: 'We offer a 3-day return policy from the date of delivery. Products must be unused, in original packaging, and in the same condition as received. All returns undergo quality inspection before refund approval.'
+          answer: 'We offer a 3-day return policy from the date of delivery. Products must be unused, in original packaging, and in the same condition as received.'
         },
         {
           question: 'How do I initiate a return?',
-          answer: 'Email us at contact@likki.app with your order number, reason for return, and photos of the product. Our team will guide you through the return process within 24 hours.'
+          answer: 'Email us at contact@likki.app with your order number, reason for return, and photos of the product. Our team will guide you within 24 hours.'
         },
         {
           question: 'When will I receive my refund?',
-          answer: 'Once your return is received and passes quality inspection, refunds are processed within 7-10 business days to your original payment method.'
+          answer: 'Once your return passes quality inspection, refunds are processed within 7-10 business days to your original payment method.'
         },
         {
-          question: 'Are there any items that cannot be returned?',
-          answer: 'Customized or personalized orders cannot be returned unless they arrive defective. Items showing signs of use or damage caused by the customer are also not eligible for returns.'
+          question: 'Are there any non-returnable items?',
+          answer: 'Customized or personalized orders cannot be returned unless they arrive defective.'
         }
       ]
     },
@@ -151,34 +121,16 @@ export default function FAQ() {
       icon: <Gift className="w-5 h-5 text-terracotta-400" />,
       faqs: [
         {
-          question: 'Can I send flowers as a gift?',
-          answer: 'Absolutely! Likki App makes a perfect gift. You can add a gift message at checkout and we\'ll include a beautiful gift card with your personal message.'
+          question: 'Can I send an order as a gift?',
+          answer: 'Absolutely! You can add a gift message at checkout and we will include a gift card with your personal note.'
         },
         {
           question: 'Do you offer gift wrapping?',
-          answer: 'Yes! Premium gift wrapping is available as an add-on option. Your flowers will arrive in elegant packaging, perfect for any occasion.'
+          answer: 'Yes! Premium gift wrapping is available as an add-on option at checkout.'
         },
         {
-          question: 'Can I schedule a delivery for a specific date?',
-          answer: 'We\'re working on adding scheduled delivery options. Currently, please place your order 7-10 days before the desired date to ensure timely delivery.'
-        }
-      ]
-    },
-    {
-      title: 'Care & Maintenance',
-      icon: <Leaf className="w-5 h-5 text-sage-500" />,
-      faqs: [
-        {
-          question: 'How do I care for my Likki App flowers?',
-          answer: 'Keep your flowers away from direct sunlight and moisture. Dust gently with a soft brush or use a hairdryer on cool setting. With proper care, they\'ll remain beautiful for years!'
-        },
-        {
-          question: 'Can the flowers get wet?',
-          answer: 'No, please keep your flowers away from water and high humidity as they\'re made of paper. If they accidentally get wet, let them dry naturally in a well-ventilated area.'
-        },
-        {
-          question: 'Can I keep them outdoors?',
-          answer: 'Our flowers are designed for indoor use only. Outdoor exposure to sun, rain, and weather elements will damage them. For outdoor decor, consider our weather-resistant options (coming soon!).'
+          question: 'Can I schedule delivery for a specific date?',
+          answer: 'Please place your order 7-10 days before the desired date to ensure timely delivery.'
         }
       ]
     }
@@ -211,27 +163,8 @@ export default function FAQ() {
             How can we help you?
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            Find answers to common questions about our everlasting paper flowers,
-            plantable seeds, ordering, shipping, and more.
+            Find answers to common questions about our products, ordering, shipping, returns, and more.
           </p>
-        </div>
-
-        {/* Plantable Seeds Highlight */}
-        <div className="bg-gradient-to-r from-sage-100 to-cream-100 rounded-2xl p-6 mb-10 border border-sage-200">
-          <div className="flex items-start gap-4">
-            <div className="flex-shrink-0 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm">
-              <Sprout className="w-6 h-6 text-sage-600" />
-            </div>
-            <div>
-              <h3 className="font-serif font-bold text-forest-700 text-lg mb-2">
-                Discover the Magic of Plantable Seeds!
-              </h3>
-              <p className="text-gray-600 text-sm">
-                Every Likki App flower contains real seeds that can grow into beautiful blooms.
-                Check out our "Plantable Seeds" section below to learn how to grow real flowers from your gift!
-              </p>
-            </div>
-          </div>
         </div>
 
         {/* FAQ Categories */}

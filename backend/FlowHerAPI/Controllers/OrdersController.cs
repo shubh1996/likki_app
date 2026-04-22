@@ -317,36 +317,23 @@ public class OrdersController : ControllerBase
 <body style='font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px; background-color: #f5f5f0;'>
     <div style='background: linear-gradient(135deg, #2d5016 0%, #3d6b1e 100%); padding: 30px; text-align: center; border-radius: 10px 10px 0 0;'>
         <h1 style='color: white; margin: 0; font-size: 28px;'>Likki</h1>
-        <p style='color: #c5e1a5; margin: 10px 0 0 0; font-size: 14px;'>Forever in bloom</p>
+        <p style='color: #c5e1a5; margin: 10px 0 0 0; font-size: 14px;'>Your trusted store</p>
     </div>
 
     <div style='background: white; padding: 30px; border: 1px solid #e5e7eb; border-top: none;'>
-        <h2 style='color: #2d5016; margin-top: 0;'>Your flowers have arrived! 🌸</h2>
+        <h2 style='color: #2d5016; margin-top: 0;'>Your order has been delivered!</h2>
 
         <p>Hi {customerName},</p>
 
-        <p>We hope you're loving your Likki flowers from order <strong>{orderNumber}</strong>! Our handcrafted everlasting botanicals are made with love, and we'd be thrilled to hear how you feel about them.</p>
+        <p>We hope you're happy with your order <strong>{orderNumber}</strong> from Likki App!</p>
 
         <div style='background: linear-gradient(135deg, #fffbeb, #fef3c7); padding: 25px; border-radius: 12px; margin: 25px 0; text-align: center; border: 1px solid #fde68a;'>
             <p style='font-size: 18px; font-weight: bold; color: #92400e; margin: 0 0 8px 0;'>⭐ Share Your Experience</p>
-            <p style='color: #78350f; margin: 0 0 20px 0; font-size: 14px;'>Your review helps other flower lovers discover Likki!</p>
+            <p style='color: #78350f; margin: 0 0 20px 0; font-size: 14px;'>Your review helps others discover Likki!</p>
 
-            <a href='https://g.page/r/CUwMtFVpQTwfEAI/review' style='display: inline-block; background: #2d5016; color: white; padding: 14px 28px; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 16px; margin: 5px;'>
-                ⭐ Review on Google
+            <a href='https://www.likki.app/feedback' style='display: inline-block; background: #2d5016; color: white; padding: 14px 28px; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 16px; margin: 5px;'>
+                Share Feedback
             </a>
-
-            <br/>
-
-            <a href='https://www.likki.app/feedback' style='display: inline-block; background: white; color: #2d5016; padding: 12px 28px; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 14px; margin: 10px 5px 0 5px; border: 2px solid #2d5016;'>
-                Share Feedback on Our Website
-            </a>
-        </div>
-
-        <div style='background: #f0fdf4; padding: 15px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #22c55e;'>
-            <p style='margin: 0; font-size: 14px;'>
-                <strong>🌱 Remember:</strong> Your Likki flowers contain real plantable seeds!
-                After enjoying your everlasting blooms, plant the seeds to grow real flowers.
-            </p>
         </div>
 
         <p style='color: #666; font-size: 14px;'>

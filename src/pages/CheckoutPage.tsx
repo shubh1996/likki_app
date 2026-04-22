@@ -18,9 +18,9 @@ const INDIAN_STATES = [
     'Delhi', 'Jammu and Kashmir', 'Ladakh', 'Lakshadweep', 'Puducherry',
 ];
 
-const FREE_SHIPPING_COUPON = 'FLOWHERSHIP';
-const FREE_SHIPPING_COUPON_LABEL = 'Grand Launch Offer';
-const COUPON_CODE = 'BLOOMFAM10';
+const FREE_SHIPPING_COUPON = 'FREESHIP';
+const FREE_SHIPPING_COUPON_LABEL = 'Free Shipping Offer';
+const COUPON_CODE = 'SAVE10';
 const COUPON_DISCOUNT_PERCENT = 10;
 
 export default function CheckoutPage() {
@@ -44,22 +44,18 @@ export default function CheckoutPage() {
     });
     const [giftNote, setGiftNote] = useState('');
 
-    const isKarnataka = formData.state.toLowerCase() === 'karnataka';
     const subtotal = getTotal();
 
     const shippingCost = useMemo(() => {
         if (!pinChecked || !formData.state) return 0;
         if (freeShippingCoupon) return 0;
-        if (isKarnataka) {
-            return subtotal >= 499 ? 0 : 49;
-        }
         return subtotal >= 999 ? 0 : 99;
-    }, [pinChecked, formData.state, isKarnataka, subtotal, freeShippingCoupon]);
+    }, [pinChecked, formData.state, subtotal, freeShippingCoupon]);
 
     const couponDiscount = couponApplied ? Math.round(subtotal * COUPON_DISCOUNT_PERCENT / 100) : 0;
     const totalAmount = subtotal + shippingCost - couponDiscount;
 
-    const freeShippingThreshold = isKarnataka ? 499 : 999;
+    const freeShippingThreshold = 999;
     const amountToFreeShipping = pinChecked && formData.state
         ? Math.max(0, freeShippingThreshold - subtotal)
         : 0;
@@ -440,7 +436,7 @@ export default function CheckoutPage() {
                                     <div className="flex-1">
                                         <h4 className="font-semibold text-forest-800">{item.product.name}</h4>
                                         <p className="text-sm text-forest-600">
-                                            {item.selectedQuantity?.stems || 0} stems × {item.quantity}
+                                            {item.selectedQuantity?.stems || 0} units × {item.quantity}
                                         </p>
                                         {item.selectedCombos.length > 0 && (
                                             <p className="text-xs text-sage-600 mt-1">

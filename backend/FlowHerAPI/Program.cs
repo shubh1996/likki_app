@@ -73,7 +73,7 @@ builder.Services.AddAuthorization();
 builder.Services.AddScoped<IJwtService, JwtService>();
 builder.Services.AddScoped<IImageService, CloudinaryImageService>();
 builder.Services.AddScoped<IOtpService, OtpService>();
-builder.Services.AddScoped<ISmsService, TwilioSmsService>();
+builder.Services.AddScoped<ISmsService, MockSmsService>();
 builder.Services.AddScoped<IInvoiceService, InvoiceService>();
 builder.Services.AddScoped<IEmailService, EmailService>();
 

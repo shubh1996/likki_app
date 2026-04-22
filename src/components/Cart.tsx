@@ -41,7 +41,7 @@ export default function Cart({ isOpen, onClose, onCheckout }: CartProps) {
                         <div className="flex flex-col items-center justify-center h-full text-center">
                             <ShoppingBag className="w-16 h-16 text-sage-300 mb-4" />
                             <p className="text-forest-600 text-lg">Your tote is empty</p>
-                            <p className="text-forest-500 text-sm mt-2">Add some beautiful flowers to get started!</p>
+                            <p className="text-forest-500 text-sm mt-2">Add some items to get started!</p>
                         </div>
                     ) : (
                         <div className="space-y-4">
@@ -61,7 +61,7 @@ export default function Cart({ isOpen, onClose, onCheckout }: CartProps) {
                                             {item.product.name}
                                         </h3>
                                         <p className="text-sm text-forest-600 mb-2">
-                                            {item.selectedQuantity?.stems || 0} stems
+                                            {item.selectedQuantity?.stems || 0} units
                                         </p>
 
                                         {item.selectedCombos.length > 0 && (

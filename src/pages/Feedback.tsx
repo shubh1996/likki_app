@@ -58,7 +58,7 @@ export default function Feedback() {
               Your Voice Matters
             </h2>
             <p className="text-forest-600 max-w-md mx-auto">
-              Help us grow and bloom better. Your feedback shapes our journey toward sustainable beauty.
+              Help us improve. Your feedback shapes how we serve you better.
             </p>
           </div>
 

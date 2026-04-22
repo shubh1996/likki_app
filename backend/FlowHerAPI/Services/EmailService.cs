@@ -111,9 +111,7 @@ public class EmailService : IEmailService
 
         <div style='background: #fffbeb; padding: 15px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #f59e0b;'>
             <p style='margin: 0; font-size: 14px;'>
-                <strong>🌱 Did you know?</strong> Your Likki flowers contain real plantable seeds!
-                After enjoying your everlasting blooms, you can plant the seeds to grow real flowers.
-                Check the care instructions included with your order.
+                <strong>Thank you</strong> for shopping with Likki App!
             </p>
         </div>
 

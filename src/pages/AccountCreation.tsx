@@ -156,7 +156,7 @@ export default function AccountCreation() {
               name="address"
               value={formData.address}
               onChange={handleChange}
-              placeholder="123, MG Road, Koramangala"
+              placeholder="123, Main Street"
               className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sage-500"
               required
             />

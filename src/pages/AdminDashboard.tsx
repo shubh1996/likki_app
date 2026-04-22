@@ -24,12 +24,12 @@ export default function AdminDashboard() {
     name: '',
     description: '',
     basePrice: 0,
-    category: 'roses',
+    category: 'category-a',
     ecoFriendly: true,
     sustainabilityInfo: '',
     inStock: true,
     comboOptions: [],
-    quantityOptions: [{ stems: 12, priceModifier: 0 }],
+    quantityOptions: [{ stems: 1, priceModifier: 0 }],
   });
 
   useEffect(() => {
@@ -66,7 +66,7 @@ export default function AdminDashboard() {
       sustainabilityInfo: product.sustainabilityInfo || '',
       inStock: product.inStock,
       comboOptions: product.comboOptions || [],
-      quantityOptions: product.quantityOptions || [{ stems: 12, priceModifier: 0 }],
+      quantityOptions: product.quantityOptions || [{ stems: 1, priceModifier: 0 }],
     });
     setHasCustomizations(
       (product.comboOptions && product.comboOptions.length > 0) ||
@@ -144,12 +144,12 @@ export default function AdminDashboard() {
       name: '',
       description: '',
       basePrice: 0,
-      category: 'roses',
+      category: 'category-a',
       ecoFriendly: true,
       sustainabilityInfo: '',
       inStock: true,
       comboOptions: [],
-      quantityOptions: [{ stems: 12, priceModifier: 0 }],
+      quantityOptions: [{ stems: 1, priceModifier: 0 }],
     });
     setHasCustomizations(true);
     setSelectedFiles([]);
@@ -185,7 +185,7 @@ export default function AdminDashboard() {
   };
 
   const getImageUrl = (path: string) => {
-    if (!path) return '/placeholder-flower.jpg';
+    if (!path) return '/vite.svg';
     if (path.startsWith('http') || path.startsWith('data:')) return path;
     const baseUrl = (import.meta.env.VITE_API_URL || 'http://localhost:5230/api').replace('/api', '');
     return `${baseUrl}${path}`;
@@ -398,7 +398,7 @@ export default function AdminDashboard() {
                       value={formData.name}
                       onChange={e => setFormData({ ...formData, name: e.target.value })}
                       className="w-full px-4 sm:px-5 py-3 bg-sage-50 border-none rounded-xl sm:rounded-2xl focus:ring-2 focus:ring-sage-200 outline-none transition-all placeholder:text-sage-300 text-sm sm:text-base"
-                      placeholder="e.g. Midnight Crimson Roses"
+                      placeholder="e.g. Sample Product A"
                       required
                     />
                   </div>
@@ -410,10 +410,9 @@ export default function AdminDashboard() {
                       onChange={e => setFormData({ ...formData, category: e.target.value })}
                       className="w-full px-4 sm:px-5 py-3 bg-sage-50 border-none rounded-xl sm:rounded-2xl focus:ring-2 focus:ring-sage-200 outline-none transition-all appearance-none text-sm sm:text-base"
                     >
-                      <option value="roses">Roses</option>
-                      <option value="peonies">Peonies</option>
-                      <option value="daisies">Daisies</option>
-                      <option value="wildflowers">Wildflowers</option>
+                      <option value="category-a">Category A</option>
+                      <option value="category-b">Category B</option>
+                      <option value="category-c">Category C</option>
                       <option value="mixed">Mixed</option>
                     </select>
                   </div>
@@ -449,7 +448,7 @@ export default function AdminDashboard() {
                       value={formData.description}
                       onChange={e => setFormData({ ...formData, description: e.target.value })}
                       className="w-full px-4 sm:px-5 py-3 bg-sage-50 border-none rounded-xl sm:rounded-2xl focus:ring-2 focus:ring-sage-200 outline-none transition-all h-24 sm:h-32 resize-none text-sm sm:text-base"
-                      placeholder="Describe your flower bouquet..."
+                      placeholder="Describe your product..."
                       required
                     />
                   </div>
@@ -521,7 +520,7 @@ export default function AdminDashboard() {
                         {/* Quantity */}
                         <div className="space-y-3">
                           <div className="flex items-center justify-between">
-                            <h4 className="text-xs font-bold uppercase tracking-widest text-forest-500">Stem Variants</h4>
+                            <h4 className="text-xs font-bold uppercase tracking-widest text-forest-500">Quantity Variants</h4>
                             <button type="button" onClick={addQuantityOption} className="text-xs text-sage-600 font-bold hover:text-sage-700">+ Add</button>
                           </div>
                           {formData.quantityOptions.map((opt, i) => (

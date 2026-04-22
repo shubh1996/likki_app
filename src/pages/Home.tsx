@@ -39,7 +39,7 @@ export default function Home() {
                 </div>
               </div>
               <p className="text-cream-300 text-base max-w-sm mb-6 leading-relaxed">
-                Handcrafted everlasting botanicals that honor nature. Sustainable beauty, forever in bloom.
+                Quality products, curated with care. Delivered to your door.
               </p>
               <div className="flex gap-4 justify-center md:justify-start">
                 <a
@@ -57,15 +57,15 @@ export default function Home() {
               <ul className="space-y-3 text-sm text-cream-300">
                 <li className="flex items-center gap-2 justify-center md:justify-start">
                   <span className="w-1.5 h-1.5 rounded-full bg-sage-400"></span>
-                  100% Recycled Materials
+                  Quality Products
                 </li>
                 <li className="flex items-center gap-2 justify-center md:justify-start">
                   <span className="w-1.5 h-1.5 rounded-full bg-sage-400"></span>
-                  Plantable Seeds Inside
+                  Secure Payments
                 </li>
                 <li className="flex items-center gap-2 justify-center md:justify-start">
                   <span className="w-1.5 h-1.5 rounded-full bg-sage-400"></span>
-                  Handcrafted With Love
+                  Fast Delivery
                 </li>
               </ul>
             </div>
@@ -92,7 +92,7 @@ export default function Home() {
               <span className="text-cream-600">|</span>
               <a href="/feedback" className="text-xs text-cream-400 hover:text-cream-200 transition-colors">Feedback</a>
             </div>
-            <p className="text-[10px] text-forest-300">Made with love for the planet.</p>
+            <p className="text-[10px] text-forest-300">Made with care for our customers.</p>
           </div>
         </div>
       </footer>

@@ -6,7 +6,7 @@ export type ComboOption = {
     category: 'accessory' | 'quantity';
 }
 
-export type FlowerQuantity = {
+export type QuantityOption = {
     stems: number;
     priceModifier: number;
 }
@@ -17,11 +17,11 @@ export type Product = {
     description: string;
     basePrice: number;
     images: string[];
-    category: 'roses' | 'peonies' | 'daisies' | 'mixed' | 'wildflowers';
+    category: 'category-a' | 'category-b' | 'category-c' | 'mixed';
     ecoFriendly: boolean;
     sustainabilityInfo?: string;
     comboOptions: ComboOption[];
-    quantityOptions: FlowerQuantity[];
+    quantityOptions: QuantityOption[];
     inStock: boolean;
 }
 
@@ -29,7 +29,7 @@ export type CartItem = {
     product: Product;
     quantity: number;
     selectedCombos: ComboOption[];
-    selectedQuantity: FlowerQuantity | null;
+    selectedQuantity: QuantityOption | null;
     totalPrice: number;
 }
 

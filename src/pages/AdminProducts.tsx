@@ -25,7 +25,7 @@ export default function AdminProducts() {
     name: '',
     description: '',
     basePrice: '',
-    category: 'flowers',
+    category: 'category-a',
     ecoFriendly: true,
     inStock: true
   });
@@ -212,11 +212,10 @@ export default function AdminProducts() {
                   onChange={(e) => setNewProduct({ ...newProduct, category: e.target.value })}
                   className="input w-full"
                 >
-                  <option value="flowers">Flowers</option>
-                  <option value="roses">Roses</option>
-                  <option value="peonies">Peonies</option>
-                  <option value="daisies">Daisies</option>
-                  <option value="wildflowers">Wildflowers</option>
+                  <option value="category-a">Category A</option>
+                  <option value="category-b">Category B</option>
+                  <option value="category-c">Category C</option>
+                  <option value="mixed">Mixed</option>
                 </select>
                 <label className="flex items-center gap-2 py-2">
                   <input

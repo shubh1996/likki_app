@@ -275,7 +275,7 @@ public class ProductsController : ControllerBase
         try 
         {
             // Upload to Cloudinary
-            var publicId = await _imageService.UploadImageAsync(file, "flowher/products");
+            var publicId = await _imageService.UploadImageAsync(file, "likki/products");
 
             // Get existing images count for ordering
             var existingImages = await _context.ProductImages

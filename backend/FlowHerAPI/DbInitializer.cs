@@ -32,7 +32,7 @@ public static class DbInitializer
                     {
                         logger.LogError("✗ EnsureCreated() returned success but tables still don't exist!");
                         logger.LogInformation("This is a PostgreSQL issue - you need to DELETE the old database and create a new one.");
-                        logger.LogInformation("Go to Render dashboard > Databases > Delete the 'flowher' instance");
+                        logger.LogInformation("Go to Render dashboard > Databases > Delete the old database instance");
                         logger.LogInformation("Then create a fresh PostgreSQL database instance and update DATABASE_URL");
                         return; // Exit - can't proceed without tables
                     }
@@ -72,29 +72,29 @@ public static class DbInitializer
                 logger.LogInformation("Seeding sample products...");
                 var productConfigs = new[]
                 {
-                    new { 
-                        Name = "Pink Peony Bouquet", 
-                        CloudinaryId = "unsplash/peony-pink",
-                        Category = "peonies", 
-                        Price = 1299m 
+                    new {
+                        Name = "Sample Product A",
+                        CloudinaryId = "",
+                        Category = "category-a",
+                        Price = 999m
                     },
-                    new { 
-                        Name = "Midnight Crimson Roses", 
-                        CloudinaryId = "unsplash/roses-crimson",
-                        Category = "roses", 
-                        Price = 1499m 
+                    new {
+                        Name = "Sample Product B",
+                        CloudinaryId = "",
+                        Category = "category-b",
+                        Price = 1499m
                     },
-                    new { 
-                        Name = "Sunshine Daisy Bunch", 
-                        CloudinaryId = "unsplash/daisy-sunshine",
-                        Category = "daisies", 
-                        Price = 899m 
+                    new {
+                        Name = "Sample Product C",
+                        CloudinaryId = "",
+                        Category = "category-a",
+                        Price = 799m
                     },
-                    new { 
-                        Name = "Meadow Wildflower Mix", 
-                        CloudinaryId = "unsplash/wildflowers-meadow",
-                        Category = "wildflowers", 
-                        Price = 1199m 
+                    new {
+                        Name = "Sample Product D",
+                        CloudinaryId = "",
+                        Category = "category-b",
+                        Price = 1199m
                     }
                 };
 
@@ -103,7 +103,7 @@ public static class DbInitializer
                     var product = new Product
                     {
                         Name = config.Name,
-                        Description = $"{config.Name} - Artisanal paper floral arrangement handcrafted for lasting beauty.",
+                        Description = $"{config.Name} - A great product.",
                         BasePrice = config.Price,
                         Category = config.Category,
                         EcoFriendly = true,

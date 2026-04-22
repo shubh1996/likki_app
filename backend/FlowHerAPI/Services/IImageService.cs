@@ -5,7 +5,7 @@ namespace LikkiAPI.Services;
 
 public interface IImageService
 {
-    Task<string> UploadImageAsync(IFormFile file, string folder = "flowher");
+    Task<string> UploadImageAsync(IFormFile file, string folder = "likki");
     Task<bool> DeleteImageAsync(string publicId);
     string GetImageUrl(string publicId, int width = 800, int height = 800);
 }

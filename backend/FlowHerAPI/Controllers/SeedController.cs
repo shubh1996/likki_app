@@ -43,7 +43,7 @@ public class SeedController : ControllerBase
                     Phone = "+919986857745",
                     Username = "testuser",
                     FullName = "Test User",
-                    Email = "test@flowher.com",
+                    Email = "test@example.com",
                     PasswordHash = "dummy",
                     OtpVerified = true,
                     CreatedAt = DateTime.UtcNow.AddDays(-30)
@@ -84,14 +84,14 @@ public class SeedController : ControllerBase
             var statuses = new[] { "pending", "processing", "shipped", "delivered", "cancelled" };
             var addresses = new[]
             {
-                "123 MG Road, Koramangala\nBangalore, Karnataka 560034",
-                "456 Linking Road, Bandra West\nMumbai, Maharashtra 400050",
-                "789 Connaught Place\nNew Delhi 110001",
-                "321 Anna Salai, T Nagar\nChennai, Tamil Nadu 600017",
-                "654 Park Street\nKolkata, West Bengal 700016",
-                "987 FC Road, Shivaji Nagar\nPune, Maharashtra 411005",
-                "147 MG Road, Camp\nPune, Maharashtra 411001",
-                "258 Brigade Road\nBangalore, Karnataka 560001",
+                "12 Main Street\nCity A 110001",
+                "45 Park Avenue\nCity B 400001",
+                "78 Lake Road\nCity C 600001",
+                "32 Hill View\nCity D 700001",
+                "65 River Side\nCity E 500001",
+                "98 Garden Lane\nCity F 411001",
+                "14 Market Square\nCity G 560001",
+                "25 Central Avenue\nCity H 380001",
             };
 
             var ordersCreated = 0;

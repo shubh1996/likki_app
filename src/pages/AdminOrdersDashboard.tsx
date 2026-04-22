@@ -252,7 +252,7 @@ export default function AdminOrdersDashboard() {
                           <span>
                             {order.items.length} item{order.items.length !== 1 ? 's' : ''}
                             {order.items.some(i => i.selectedQuantityStems) && (
-                              <> · {order.items.map(i => i.selectedQuantityStems).filter(Boolean).join(', ')} stems</>
+                              <> · {order.items.map(i => i.selectedQuantityStems).filter(Boolean).join(', ')} units</>
                             )}
                           </span>
                           {order.customerName && (
@@ -353,7 +353,7 @@ export default function AdminOrdersDashboard() {
                                   <span className="text-forest-700">{item.productName}</span>
                                   <span className="text-sage-500 ml-2">×{item.quantity}</span>
                                   {item.selectedQuantityStems && (
-                                    <span className="text-xs text-forest-600 font-medium ml-1">({item.selectedQuantityStems} stems)</span>
+                                    <span className="text-xs text-forest-600 font-medium ml-1">({item.selectedQuantityStems} units)</span>
                                   )}
                                   {item.selectedCombo && (
                                     <span className="text-xs text-sage-500 block">+ {item.selectedCombo}</span>

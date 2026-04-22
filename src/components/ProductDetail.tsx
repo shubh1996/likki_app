@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { X, Leaf, ChevronLeft, ChevronRight, Maximize2 } from 'lucide-react';
-import type { Product, ComboOption, FlowerQuantity } from '../types/product';
+import type { Product, ComboOption, QuantityOption } from '../types/product';
 import { useCartStore } from '../store/cartStore';
 import toast from 'react-hot-toast';
 
@@ -13,16 +13,15 @@ interface ProductDetailProps {
 export default function ProductDetail({ product, isOpen, onClose }: ProductDetailProps) {
     const [currentImageIndex, setCurrentImageIndex] = useState(0);
     const [selectedCombos, setSelectedCombos] = useState<ComboOption[]>([]);
-    const [selectedQuantity, setSelectedQuantity] = useState<FlowerQuantity | null>(null);
+    const [selectedQuantity, setSelectedQuantity] = useState<QuantityOption | null>(null);
     const [quantity, setQuantity] = useState(1);
     const [fullscreenOpen, setFullscreenOpen] = useState(false);
     const addItem = useCartStore((state) => state.addItem);
 
     if (!isOpen || !product) return null;
 
-    // Initialize selected quantity to smallest stem option
     if (!selectedQuantity && product.quantityOptions.length > 0) {
-        const smallest = [...product.quantityOptions].sort((a, b) => a.stems - b.stems)[0];
+        const smallest = [...product.quantityOptions].sort((a, b) => a.priceModifier - b.priceModifier)[0];
         setSelectedQuantity(smallest);
     }
 
@@ -50,7 +49,7 @@ export default function ProductDetail({ product, isOpen, onClose }: ProductDetai
             product,
             quantity,
             selectedCombos,
-            selectedQuantity: selectedQuantity || { stems: 1, priceModifier: 0 }, // Fallback for simple products
+            selectedQuantity: selectedQuantity || { stems: 1, priceModifier: 0 },
         });
 
         toast.success(`${product.name} added to tote`);
@@ -148,19 +147,19 @@ export default function ProductDetail({ product, isOpen, onClose }: ProductDetai
                             {/* Quantity Selection */}
                             {product.quantityOptions.length > 0 && (
                                 <div>
-                                    <h3 className="font-semibold text-forest-800 mb-3">Select Quantity</h3>
+                                    <h3 className="font-semibold text-forest-800 mb-3">Select Option</h3>
                                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                                        {[...product.quantityOptions].sort((a, b) => a.stems - b.stems).map((option) => (
+                                        {[...product.quantityOptions].sort((a, b) => a.priceModifier - b.priceModifier).map((option, idx) => (
                                             <button
-                                                key={option.stems}
+                                                key={idx}
                                                 onClick={() => setSelectedQuantity(option)}
-                                                className={`p-3 rounded-xl border-2 transition-all ${selectedQuantity?.stems === option.stems
+                                                className={`p-3 rounded-xl border-2 transition-all ${selectedQuantity === option
                                                     ? 'border-sage-500 bg-sage-50 text-sage-700'
                                                     : 'border-sage-200 hover:border-sage-300'
                                                     }`}
                                             >
                                                 <div className="font-semibold">{option.stems}</div>
-                                                <div className="text-xs text-forest-600">stems</div>
+                                                <div className="text-xs text-forest-600">units</div>
                                             </button>
                                         ))}
                                     </div>
